@@ -104,7 +104,7 @@ teachers_db = {
 room_database = [
     # --- 教室棟２階 ---
     {
-        'id': '教室棟2階-H科',
+        'id': '教室棟2F-H科',
         'name': 'H科',
         'floor': 1,
         'x': 68,       # 左からの位置

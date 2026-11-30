@@ -515,7 +515,7 @@
         roomsData.forEach(room => {
             const opt = document.createElement('option');
             opt.value = room.id;
-            opt.innerText = `${room.floor}F - ${room.name}`;
+            opt.innerText = `${floorNames[room.floor]} - ${room.name}`;
             select.appendChild(opt);
         });
     }
